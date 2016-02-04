@@ -1,5 +1,5 @@
 #List of participants
 
-*Constantino
-*José
-*Pablo
+* Constantino
+* José
+* Pablo
